@@ -1,6 +1,6 @@
-# FreeFall Raio-X: INEMA’s free toolkit
+# FreeFall Raio-X: ARCKHÉ AI’s free toolkit
 
-[![FreeFall Raio-X: INEMA’s free toolkit](guia/assets/banner-en.jpg)](https://inematds.github.io/freefall-raiox/guia/en/)
+[![FreeFall Raio-X: ARCKHÉ AI’s free toolkit](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-freefall-raiox/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ FreeFall is a free, open-source agent on GitHub that does on a Mac what OpenAI�
 
 ## 📖 User guide
 
-Full guide at **https://inematds.github.io/freefall-raiox/guia/en/**
+Full guide at **https://linnoff88-dev.github.io/arckhe-freefall-raiox/guia/en/**
 
 Build it from scratch with [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese).
 
 ## Prompt to paste into your AI assistant
 
 ```text
-Read the repository at https://github.com/inematds/freefall-raiox (the README, ANALISE.md (in Portuguese), and the kit
+Read the repository at https://github.com/linnoff88-dev/arckhe-freefall-raiox (the README, ANALISE.md (in Portuguese), and the kit
 folder). Explain in plain English what FreeFall does, what it actually costs, what data leaves my computer, and what
 the risks are. Get my approval before installing anything. First, ask me what kind of computer I have (a Mac with an
 M-series chip, an Intel Mac, Windows, or Linux), whether I want all screen data to stay on my computer, whether I have
@@ -30,9 +30,9 @@ in dry-run mode.
 
 ## How to use it without installing and where to download it
 
-- **Just want to understand how it works?** The [guide](https://inematds.github.io/freefall-raiox/guia/en/) and the [analysis](ANALISE.md) (in Portuguese) explain it all without requiring an installation.
+- **Just want to understand how it works?** The [guide](https://linnoff88-dev.github.io/arckhe-freefall-raiox/guia/en/) and the [analysis](ANALISE.md) (in Portuguese) explain it all without requiring an installation.
 - **Where can I find FreeFall?** The source code is at https://github.com/walidboulanouar/freefall, and the installer is on its Releases page. The DMG is for Macs with Apple silicon.
-- **Where can I download the kit?** The kit is a folder of Python files with no installer, available at https://github.com/inematds/freefall-raiox
+- **Where can I download the kit?** The kit is a folder of Python files with no installer, available at https://github.com/linnoff88-dev/arckhe-freefall-raiox
 
 ## The process from start to finish (8 steps)
 
@@ -40,7 +40,7 @@ in dry-run mode.
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/inematds/freefall-raiox && cd freefall-raiox` | 🤖 |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-freefall-raiox && cd freefall-raiox` | 🤖 |
 | 2 | Test the kit | `python3 -m unittest discover -s tests -t .` → `Ran 38 tests … OK` | ⚙️ |
 | 3 | Read the analysis | [ANALISE.md](ANALISE.md) (in Portuguese) covers modes, costs, what data leaves your computer, safeguards, and risks. | 🧠 |
 | 4 | Download the FreeFall source code (without installing it) | `git clone --depth 50 https://github.com/walidboulanouar/freefall ../freefall` | 🤖 |

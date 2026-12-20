@@ -56,7 +56,7 @@ def _preparo(a):
 
 
 def main(argv=None):
-    p = argparse.ArgumentParser(prog="python3 -m kit", description="Kit freefall-raiox (INEMA)")
+    p = argparse.ArgumentParser(prog="python3 -m kit", description="Kit freefall-raiox (ARCKHÉ AI)")
     s = p.add_subparsers(dest="cmd", required=True)
     r = s.add_parser("raiox", help="nota de um repositório antes de instalar")
     r.add_argument("pasta")

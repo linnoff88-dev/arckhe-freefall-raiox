@@ -18,7 +18,7 @@ def escolher(sistema="mac", privado=False, chatgpt_pro=False, chatgpt=False, ram
         return dict(base, nome="Esperar (o FreeFall não roda em Mac Intel)",
                     porque="O FreeFall pede macOS 14+ com chip Apple Silicon; o instalador é só arm64. O Skydive pede macOS 26.",
                     custo="—", sai_do_pc="nada", precisa="um Mac com chip M1 ou mais novo",
-                    dica="Para Windows/Linux/Intel, veja agentes que rodam nesses sistemas (ex.: o kit opensky-local do INEMA).")
+                    dica="Para Windows/Linux/Intel, veja agentes que rodam nesses sistemas (ex.: o kit opensky-local do ARCKHÉ AI).")
     if sistema in ("windows", "linux"):
         return dict(base, nome="Esperar, ou só testar o preview em dry-run/guide",
                     porque=f"No {sistema.capitalize()} o FreeFall é preview de linha de comando: recusa o modo drive e o "
